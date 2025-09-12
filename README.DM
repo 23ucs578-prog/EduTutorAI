@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta http-equiv="refresh" content="0; url=https://huggingface.co/spaces/Ragul507/edututor.ai" />
+  <meta http-equiv="refresh" content="0; url=```html
+<a href="https://huggingface.co/spaces/Ragul507/edututor.ai">click here</a>
+ />
   <title>Citizen-AI</title>
 </head>
 <body>
