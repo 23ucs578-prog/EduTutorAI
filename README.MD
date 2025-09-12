@@ -1,1 +1,1 @@
-[edututor.ai on Hugging Face](https://huggingface.co/spaces/Ragul507/edututor.ai)
+[click here to use EduTutor_ai](https://huggingface.co/spaces/Ragul507/edututor.ai)
